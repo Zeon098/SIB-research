@@ -1,0 +1,5 @@
+model,R2_mean,R2_std,MAE_mean,RMSE_mean
+Random Forest,-0.345,0.137,97.13,121.48
+XGBoost,-0.524,0.345,100.67,128.32
+Gradient Boosting,-0.55,0.335,104.36,128.81
+Linear Regression,-1.367,1.313,116.11,146.32

@@ -1,0 +1,29 @@
+feature,importance
+d002_spacing_A,0.14482362239129432
+material_category_Metal-doped,0.1410772029534683
+bet_surface_area_m2_g,0.12708870507190106
+carbonization_temp_C,0.09074603927944691
+current_density_A_g,0.08135140458636733
+num_dopant_elements,0.07981302954707466
+pore_volume_cm3_g,0.07766592950481957
+id_ig_ratio,0.07601347340742419
+num_cycles,0.02734612426398547
+synthesis_method_Other,0.02551865632616613
+precursor_category_Synthetic Organic/Polymer,0.02261654697416191
+precursor_category_Biomass-derived,0.01812254007395852
+material_category_Non-metal Co-doped,0.016123845079835362
+synthesis_method_Pyrolysis,0.01454666974819793
+material_category_Undoped,0.012157216300211795
+synthesis_method_Direct Carbonization,0.008887994437392738
+synthesis_method_Hydrothermal-assisted,0.007015375023107748
+precursor_category_Fossil-derived,0.006335530775741712
+material_category_Non-metal-doped,0.005035473068269347
+synthesis_method_Pre-oxidation + Carbonization,0.003969423703323245
+synthesis_method_Two-step Carbonization,0.00390661226134199
+precursor_category_Biopolymer-derived,0.0025851630778421807
+material_category_Metal + Non-metal Co-doped,0.0021721279898659946
+precursor_category_Other/Unclassified,0.0015167421899766867
+material_category_Metalloid-doped,0.0013614758506584836
+material_category_Enzyme-treated,0.0013081687705386565
+synthesis_method_Ball Milling + Calcination/Carbonization,0.0005382015832375569
+precursor_category_Biomass + Organic Mixed,0.00035670576039028407
